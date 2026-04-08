@@ -1,0 +1,170 @@
+
+.box{
+  width: 50px;
+  height: 50px;
+  background-color: #F7941F;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: white;
+  font-size: 44px;
+  border-radius: 8px;
+}
+
+.box1{
+  width: 240px;
+  height: 240px;
+  background-color: #995DB5;
+  border-radius: 8px;
+
+  display: flex;
+  gap: 8px;
+  padding: 8px;
+  justify-content: start;
+}
+
+.box2{
+  width: 240px;
+  height: 240px;
+  background-color: #995DB5;
+  border-radius: 8px;
+
+  display: flex;
+  gap: 8px;
+  padding: 8px;
+  flex-direction: column;
+}
+
+.box3{
+  width: 240px;
+  height: 240px;
+  background-color: #995DB5;
+  border-radius: 8px;
+
+  display: flex;
+  gap: 8px;
+  padding: 8px;
+  flex-wrap: wrap;
+}
+
+.box4{
+  width: 240px;
+  height: 240px;
+  background-color: #995DB5;
+  border-radius: 8px;
+
+  display: flex;
+  gap: 8px;
+  padding: 8px;
+  justify-content: space-around;
+}
+
+.box5{
+  width: 240px;
+  height: 240px;
+  background-color: #995DB5;
+  border-radius: 8px;
+
+  display: flex;
+  gap: 8px;
+  padding: 8px;
+}
+
+.box6{
+  width: 240px;
+  height: 240px;
+  background-color: #995DB5;
+  border-radius: 8px;
+
+  display: flex;
+  gap: 8px;
+  padding: 8px;
+  justify-content: end;
+}
+
+.box7{
+  width: 240px;
+  height: 240px;
+  background-color: #995DB5;
+  border-radius: 8px;
+
+  display: flex;
+  gap: 8px;
+  padding: 8px;
+  justify-content: center;
+}
+
+.box8{
+  width: 240px;
+  height: 240px;
+  background-color: #995DB5;
+  border-radius: 8px;
+
+  display: flex;
+  gap: 8px;
+  padding: 8px;
+  justify-content: space-around;
+}
+
+.box9{
+  width: 240px;
+  height: 240px;
+  background-color: #995DB5;
+  border-radius: 8px;
+
+  display: flex;
+  gap: 8px;
+  padding: 8px;
+}
+
+.box10{
+  width: 240px;
+  height: 240px;
+  background-color: #995DB5;
+  border-radius: 8px;
+
+  display: flex;
+  gap: 8px;
+  padding: 8px;
+  align-items: start;
+  align-items: flex-end;
+}
+
+.box11{
+  width: 240px;
+  height: 240px;
+  background-color: #995DB5;
+  border-radius: 8px;
+
+  display: flex;
+  gap: 8px;
+  padding: 8px;
+  justify-content: start;
+  align-items: center;
+}
+
+.box12{
+  width: 240px;
+  height: 240px;
+  background-color: #995DB5;
+  border-radius: 8px;
+
+  display: flex;
+  gap: 8px;
+  padding: 8px;
+  justify-content: space-around;
+
+
+}
+
+.container{
+  
+
+  display: flex;
+  width: 1200px;
+  justify-content: center;
+  gap: 40px;
+  flex-wrap: wrap;
+  margin: 0 auto;
+}
